@@ -9,5 +9,6 @@
      dominant-baseline="central">
     <text x="150" y="110">> Be</text>
     <text x="150" y="190">Leap</text>
+    <text x="150" y="250" font-size="50" fill="#8B0029">KU</text>
   </g>
 </svg>
